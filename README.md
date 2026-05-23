@@ -1,6 +1,6 @@
 # 🚦 India Road Accident Analysis Dashboard
 
-![Dashboard Preview](Screenshot_2026-05-23_121535.png)
+![Dashboard Preview](india_road_accident_dashboard.png)
 
 > A comprehensive data analytics project examining road accident patterns across India — built to uncover actionable insights that can inform policy, awareness campaigns, and safety interventions.
 
