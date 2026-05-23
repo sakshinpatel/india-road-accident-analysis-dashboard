@@ -127,7 +127,7 @@ Whether you're a policymaker, researcher, or data enthusiast, this project trans
 
 **Sakshi Patel**
 📧 sakshinpatel2005@gmail.com
-🔗 [LinkedIn](https://linkedin.com/in/sakshi-patel) | [GitHub](https://github.com/sakshi-patel)
+🔗 [LinkedIn](https://www.linkedin.com/in/sakshipatel2005/) | [GitHub](https://github.com/sakshinpatel)
 
 *Aspiring Data Analyst passionate about using data to solve real-world problems and drive meaningful change.*
 
@@ -141,8 +141,6 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 <div align="center">
 
-⭐ **If you found this project useful, please consider giving it a star!** ⭐
-
-*Made with ❤️ and data*
+*Made with data*
 
 </div>
